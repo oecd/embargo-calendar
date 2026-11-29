@@ -2,9 +2,8 @@
 
 Data generated on | |
 |:-----|------:|
-| *Friday 27 November 2026 at 22:49* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Sunday 29 November 2026 at 22:50* | [See embargoes by publication](embargoes-by-publication.md) |
 
-* [26 November 2026](#26-november-2026)
 * [3 December 2026](#3-december-2026)
 * [4 December 2026](#4-december-2026)
 * [5 December 2026](#5-december-2026)
@@ -12,52 +11,6 @@ Data generated on | |
 * [8 December 2026](#8-december-2026)
 * [10 December 2026](#10-december-2026)
 * [17 December 2026](#17-december-2026)
-
-------
-
-# 26 November 2026
-
-## [OECD Economic Surveys: Indonesia 2026](https://doi.org/10.1787/88fb7181-en)
-
-Embargo date | Launch date
--------------|:------------:
-Thursday 26 November 2026 at 2:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Economic survey*
-* Format: *PDF*
-
-------
-
-## [OECD Capital Market Review of Viet Nam 2026](https://doi.org/10.1787/7a3aeb01-en)
-
-Embargo date | Launch date
--------------|:------------:
-Thursday 26 November 2026 at 8:30 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Directorate for Financial and Enterprise Affairs*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Book*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
 
 ------
 

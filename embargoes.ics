@@ -2,82 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//OECD Embargo Calendar//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:10.1787/88fb7181-end3e63
-SUMMARY:[Economic survey] OECD Economic Surveys:
-  Indonesia 2026
-DESCRIPTION:*[Economic survey] OECD Economic Surveys
- : Indonesia 2026*\n\nDirectorate: Econom
- ics Department\nLanguage: English\nDOI: 
- https://doi.org/10.1787/88fb7181-en\nPub
- lication type: Economic survey\nReleased
-  as: PDF\n\nEmbargo date/time: Thursday,
-  26 November 2026, 2:00 (GMT)\n\nOECD.or
- g export: never\nFTI loaded: ✓\n\nFor mo
- re information see: https://oecd.github.
- io/embargo-calendar/embargoes-by-publica
- tion.html.\n\nPlease note: This informat
- ion was correct as of this afternoon at 
- 22:49, it is updated each night; therefo
- re any subsequent updates may not yet be
-  visible here. Also, please be aware tha
- t the different released media (PDF, HTM
- L, etc.) are not necessarily released at
-  the same time. For complete and up-to-d
- ate information see here: http://kappa.o
- ecd.org/v3/search?term=88fb7181-en.
-DTSTAMP:20261127T224954Z
-DTSTART:20261126T020000Z
-DTEND:20261126T021500Z
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT48H
-REPEAT:1
-DURATION:PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder: [Economic survey] OECD Economi
- c Surveys: Indonesia 2026
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:10.1787/7a3aeb01-end3e223
-SUMMARY:[Book] OECD Capital Market Review of Vie
- t Nam 2026
-DESCRIPTION:*[Book] OECD Capital Market Review of Vi
- et Nam 2026*\n\nDirectorate: Directorate
-  for Financial and Enterprise Affairs\nL
- anguage: English\nDOI: https://doi.org/1
- 0.1787/7a3aeb01-en\nPublication type: Bo
- ok\nReleased as: HTML, Paperback, PDF, Z
- JCR, ZXML\n\nEmbargo date/time: Thursday
- , 26 November 2026, 8:30 (GMT)\n\nOECD.o
- rg export: never\nFTI loaded: ✓\n\nFor m
- ore information see: https://oecd.github
- .io/embargo-calendar/embargoes-by-public
- ation.html.\n\nPlease note: This informa
- tion was correct as of this afternoon at
-  22:49, it is updated each night; theref
- ore any subsequent updates may not yet b
- e visible here. Also, please be aware th
- at the different released media (PDF, HT
- ML, etc.) are not necessarily released a
- t the same time. For complete and up-to-
- date information see here: http://kappa.
- oecd.org/v3/search?term=7a3aeb01-en.
-DTSTAMP:20261127T224954Z
-DTSTART:20261126T083000Z
-DTEND:20261126T084500Z
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT48H
-REPEAT:1
-DURATION:PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder: [Book] OECD Capital Market Rev
- iew of Viet Nam 2026
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:10.1787/30a34951-end3e807
+UID:10.1787/30a34951-end3e115
 SUMMARY:[Report] OECD primer on competition and 
  AI inputs for G7 jurisdictions
 DESCRIPTION:*[Report] OECD primer on competition and
@@ -92,7 +17,7 @@ DESCRIPTION:*[Report] OECD primer on competition and
  ormation see: https://oecd.github.io/emb
  argo-calendar/embargoes-by-publication.h
  tml.\n\nPlease note: This information wa
- s correct as of this afternoon at 22:49,
+ s correct as of this afternoon at 22:50,
   it is updated each night; therefore any
   subsequent updates may not yet be visib
  le here. Also, please be aware that the 
@@ -101,7 +26,7 @@ DESCRIPTION:*[Report] OECD primer on competition and
  ame time. For complete and up-to-date in
  formation see here: http://kappa.oecd.or
  g/v3/search?term=30a34951-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261203T230100Z
 DTEND:20261203T231600Z
 TRANSP:TRANSPARENT
@@ -115,7 +40,7 @@ DESCRIPTION:Reminder: [Report] OECD primer on compet
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/7d1b78b8-end3e859
+UID:10.1787/7d1b78b8-end3e167
 SUMMARY:[Issue] OECD Economic Outlook, Volume 20
  26 Issue 2
 DESCRIPTION:*[Issue] OECD Economic Outlook, Volume 2
@@ -129,7 +54,7 @@ DESCRIPTION:*[Issue] OECD Economic Outlook, Volume 2
  e: https://oecd.github.io/embargo-calend
  ar/embargoes-by-publication.html.\n\nPle
  ase note: This information was correct a
- s of this afternoon at 22:49, it is upda
+ s of this afternoon at 22:50, it is upda
  ted each night; therefore any subsequent
   updates may not yet be visible here. Al
  so, please be aware that the different r
@@ -138,7 +63,7 @@ DESCRIPTION:*[Issue] OECD Economic Outlook, Volume 2
  or complete and up-to-date information s
  ee here: http://kappa.oecd.org/v3/search
  ?term=7d1b78b8-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261204T100000Z
 DTEND:20261204T101500Z
 TRANSP:TRANSPARENT
@@ -152,7 +77,7 @@ DESCRIPTION:Reminder: [Issue] OECD Economic Outlook,
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/ca38ae70-end3e912
+UID:10.1787/ca38ae70-end3e219
 SUMMARY:[Book] Competitiveness Outlook 2026: Arm
  enia, Republic of Moldova, Ukraine
 DESCRIPTION:*[Book] Competitiveness Outlook 2026: Ar
@@ -167,7 +92,7 @@ DESCRIPTION:*[Book] Competitiveness Outlook 2026: Ar
  mation see: https://oecd.github.io/embar
  go-calendar/embargoes-by-publication.htm
  l.\n\nPlease note: This information was 
- correct as of this afternoon at 22:49, i
+ correct as of this afternoon at 22:50, i
  t is updated each night; therefore any s
  ubsequent updates may not yet be visible
   here. Also, please be aware that the di
@@ -176,7 +101,7 @@ DESCRIPTION:*[Book] Competitiveness Outlook 2026: Ar
  e time. For complete and up-to-date info
  rmation see here: http://kappa.oecd.org/
  v3/search?term=ca38ae70-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261205T230000Z
 DTEND:20261205T231500Z
 TRANSP:TRANSPARENT
@@ -191,7 +116,7 @@ DESCRIPTION:Reminder: [Book] Competitiveness Outlook
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/122288e5-end3e965
+UID:10.1787/122288e5-end3e273
 SUMMARY:[Stand-alone monograph] Assessing Progre
  ss Towards the Nordic Vision 2030
 DESCRIPTION:*[Stand-alone monograph] Assessing Progr
@@ -206,7 +131,7 @@ DESCRIPTION:*[Stand-alone monograph] Assessing Progr
   https://oecd.github.io/embargo-calendar
  /embargoes-by-publication.html.\n\nPleas
  e note: This information was correct as 
- of this afternoon at 22:49, it is update
+ of this afternoon at 22:50, it is update
  d each night; therefore any subsequent u
  pdates may not yet be visible here. Also
  , please be aware that the different rel
@@ -215,7 +140,7 @@ DESCRIPTION:*[Stand-alone monograph] Assessing Progr
   complete and up-to-date information see
   here: http://kappa.oecd.org/v3/search?t
  erm=122288e5-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261207T080000Z
 DTEND:20261207T081500Z
 TRANSP:TRANSPARENT
@@ -230,7 +155,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Assess
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/e82464dc-end3e1017
+UID:10.1787/e82464dc-end3e325
 SUMMARY:[Stand-alone monograph] Strategic Hospit
  al Planning for High Value Health System
  s
@@ -247,7 +172,7 @@ DESCRIPTION:*[Stand-alone monograph] Strategic Hospi
  e: https://oecd.github.io/embargo-calend
  ar/embargoes-by-publication.html.\n\nPle
  ase note: This information was correct a
- s of this afternoon at 22:49, it is upda
+ s of this afternoon at 22:50, it is upda
  ted each night; therefore any subsequent
   updates may not yet be visible here. Al
  so, please be aware that the different r
@@ -256,7 +181,7 @@ DESCRIPTION:*[Stand-alone monograph] Strategic Hospi
  or complete and up-to-date information s
  ee here: http://kappa.oecd.org/v3/search
  ?term=e82464dc-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261208T070000Z
 DTEND:20261208T071500Z
 TRANSP:TRANSPARENT
@@ -271,7 +196,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Strate
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/60dfcafb-end3e1812
+UID:10.1787/60dfcafb-end3e1120
 SUMMARY:[Book] OECD Review of Digital Education 
  Policy in Lithuania
 DESCRIPTION:*[Book] OECD Review of Digital Education
@@ -286,8 +211,8 @@ DESCRIPTION:*[Book] OECD Review of Digital Education
  nformation see: https://oecd.github.io/e
  mbargo-calendar/embargoes-by-publication
  .html.\n\nPlease note: This information 
- was correct as of this afternoon at 22:4
- 9, it is updated each night; therefore a
+ was correct as of this afternoon at 22:5
+ 0, it is updated each night; therefore a
  ny subsequent updates may not yet be vis
  ible here. Also, please be aware that th
  e different released media (PDF, HTML, e
@@ -295,7 +220,7 @@ DESCRIPTION:*[Book] OECD Review of Digital Education
   same time. For complete and up-to-date 
  information see here: http://kappa.oecd.
  org/v3/search?term=60dfcafb-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261208T080000Z
 DTEND:20261208T081500Z
 TRANSP:TRANSPARENT
@@ -309,7 +234,7 @@ DESCRIPTION:Reminder: [Book] OECD Review of Digital
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/77e85b04-end3e2025
+UID:10.1787/77e85b04-end3e1333
 SUMMARY:[Stand-alone monograph] Global Investmen
  t Outlook - Big Shifts, Uncertain Gains
 DESCRIPTION:*[Stand-alone monograph] Global Investme
@@ -325,7 +250,7 @@ DESCRIPTION:*[Stand-alone monograph] Global Investme
  s://oecd.github.io/embargo-calendar/emba
  rgoes-by-publication.html.\n\nPlease not
  e: This information was correct as of th
- is afternoon at 22:49, it is updated eac
+ is afternoon at 22:50, it is updated eac
  h night; therefore any subsequent update
  s may not yet be visible here. Also, ple
  ase be aware that the different released
@@ -334,7 +259,7 @@ DESCRIPTION:*[Stand-alone monograph] Global Investme
  lete and up-to-date information see here
  : http://kappa.oecd.org/v3/search?term=7
  7e85b04-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261208T081500Z
 DTEND:20261208T083000Z
 TRANSP:TRANSPARENT
@@ -349,7 +274,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Global
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/a12f5525-end3e2078
+UID:10.1787/a12f5525-end3e1386
 SUMMARY:[Stand-alone monograph] Strengthening Wo
  men’s Economic Self-Sufficiency in Germa
  ny
@@ -366,7 +291,7 @@ DESCRIPTION:*[Stand-alone monograph] Strengthening W
  ee: https://oecd.github.io/embargo-calen
  dar/embargoes-by-publication.html.\n\nPl
  ease note: This information was correct 
- as of this afternoon at 22:49, it is upd
+ as of this afternoon at 22:50, it is upd
  ated each night; therefore any subsequen
  t updates may not yet be visible here. A
  lso, please be aware that the different 
@@ -375,7 +300,7 @@ DESCRIPTION:*[Stand-alone monograph] Strengthening W
  For complete and up-to-date information 
  see here: http://kappa.oecd.org/v3/searc
  h?term=a12f5525-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261208T090000Z
 DTEND:20261208T091500Z
 TRANSP:TRANSPARENT
@@ -390,7 +315,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Streng
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/8426959d-end3e2183
+UID:10.1787/8426959d-end3e1490
 SUMMARY:[Book] Drivers of Growth in All Types of
   Regions
 DESCRIPTION:*[Book] Drivers of Growth in All Types o
@@ -405,7 +330,7 @@ DESCRIPTION:*[Book] Drivers of Growth in All Types o
  ://oecd.github.io/embargo-calendar/embar
  goes-by-publication.html.\n\nPlease note
  : This information was correct as of thi
- s afternoon at 22:49, it is updated each
+ s afternoon at 22:50, it is updated each
   night; therefore any subsequent updates
   may not yet be visible here. Also, plea
  se be aware that the different released 
@@ -414,7 +339,7 @@ DESCRIPTION:*[Book] Drivers of Growth in All Types o
  ete and up-to-date information see here:
   http://kappa.oecd.org/v3/search?term=84
  26959d-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261210T080000Z
 DTEND:20261210T081500Z
 TRANSP:TRANSPARENT
@@ -428,7 +353,7 @@ DESCRIPTION:Reminder: [Book] Drivers of Growth in Al
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/a8a96038-end3e2235
+UID:10.1787/a8a96038-end3e1543
 SUMMARY:[Book] Revenue Statistics 2026 - Converg
  ence of Tax Revenues
 DESCRIPTION:*[Book] Revenue Statistics 2026 - Conver
@@ -443,7 +368,7 @@ DESCRIPTION:*[Book] Revenue Statistics 2026 - Conver
  ://oecd.github.io/embargo-calendar/embar
  goes-by-publication.html.\n\nPlease note
  : This information was correct as of thi
- s afternoon at 22:49, it is updated each
+ s afternoon at 22:50, it is updated each
   night; therefore any subsequent updates
   may not yet be visible here. Also, plea
  se be aware that the different released 
@@ -452,7 +377,7 @@ DESCRIPTION:*[Book] Revenue Statistics 2026 - Conver
  ete and up-to-date information see here:
   http://kappa.oecd.org/v3/search?term=a8
  a96038-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -466,7 +391,7 @@ DESCRIPTION:Reminder: [Book] Revenue Statistics 2026
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/1597a636-end3e2288
+UID:10.1787/1597a636-end3e1596
 SUMMARY:[Book] Consumption Tax Trends 2026 - VAT
  /GST and Excise, Core Features and Trend
  s
@@ -482,8 +407,8 @@ DESCRIPTION:*[Book] Consumption Tax Trends 2026 - VA
  nformation see: https://oecd.github.io/e
  mbargo-calendar/embargoes-by-publication
  .html.\n\nPlease note: This information 
- was correct as of this afternoon at 22:4
- 9, it is updated each night; therefore a
+ was correct as of this afternoon at 22:5
+ 0, it is updated each night; therefore a
  ny subsequent updates may not yet be vis
  ible here. Also, please be aware that th
  e different released media (PDF, HTML, e
@@ -491,7 +416,7 @@ DESCRIPTION:*[Book] Consumption Tax Trends 2026 - VA
   same time. For complete and up-to-date 
  information see here: http://kappa.oecd.
  org/v3/search?term=1597a636-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -506,7 +431,7 @@ DESCRIPTION:Reminder: [Book] Consumption Tax Trends
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/cdab7f59-end3e2447
+UID:10.1787/cdab7f59-end3e1755
 SUMMARY:[Stand-alone monograph] Global Landscape
   of Extended Producer Responsibility - P
  olicies, Progress, Practice
@@ -523,7 +448,7 @@ DESCRIPTION:*[Stand-alone monograph] Global Landscap
  rmation see: https://oecd.github.io/emba
  rgo-calendar/embargoes-by-publication.ht
  ml.\n\nPlease note: This information was
-  correct as of this afternoon at 22:49, 
+  correct as of this afternoon at 22:50, 
  it is updated each night; therefore any 
  subsequent updates may not yet be visibl
  e here. Also, please be aware that the d
@@ -532,7 +457,7 @@ DESCRIPTION:*[Stand-alone monograph] Global Landscap
  me time. For complete and up-to-date inf
  ormation see here: http://kappa.oecd.org
  /v3/search?term=cdab7f59-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -547,7 +472,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Global
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/8d03a19e-end3e2501
+UID:10.1787/8d03a19e-end3e1808
 SUMMARY:[Stand-alone monograph] Supporting Inves
  tment in Energy Efficiency and Digitalis
  ation in Italy - Evidence from the Evalu
@@ -566,7 +491,7 @@ DESCRIPTION:*[Stand-alone monograph] Supporting Inve
  ion see: https://oecd.github.io/embargo-
  calendar/embargoes-by-publication.html.\
  n\nPlease note: This information was cor
- rect as of this afternoon at 22:49, it i
+ rect as of this afternoon at 22:50, it i
  s updated each night; therefore any subs
  equent updates may not yet be visible he
  re. Also, please be aware that the diffe
@@ -575,7 +500,7 @@ DESCRIPTION:*[Stand-alone monograph] Supporting Inve
  ime. For complete and up-to-date informa
  tion see here: http://kappa.oecd.org/v3/
  search?term=8d03a19e-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261217T080000Z
 DTEND:20261217T081500Z
 TRANSP:TRANSPARENT
@@ -592,7 +517,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Suppor
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/9491ba42-end3e2554
+UID:10.1787/9491ba42-end3e1862
 SUMMARY:[Stand-alone monograph] Building a Quali
  ty Framework for Better Long-Term Care i
  n Poland
@@ -609,7 +534,7 @@ DESCRIPTION:*[Stand-alone monograph] Building a Qual
  mation see: https://oecd.github.io/embar
  go-calendar/embargoes-by-publication.htm
  l.\n\nPlease note: This information was 
- correct as of this afternoon at 22:49, i
+ correct as of this afternoon at 22:50, i
  t is updated each night; therefore any s
  ubsequent updates may not yet be visible
   here. Also, please be aware that the di
@@ -618,7 +543,7 @@ DESCRIPTION:*[Stand-alone monograph] Building a Qual
  e time. For complete and up-to-date info
  rmation see here: http://kappa.oecd.org/
  v3/search?term=9491ba42-en.
-DTSTAMP:20261127T224954Z
+DTSTAMP:20261129T225028Z
 DTSTART:20261217T090000Z
 DTEND:20261217T091500Z
 TRANSP:TRANSPARENT

@@ -2,49 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Friday 27 November 2026 at 22:49* | [See embargoes by date](embargoes-by-date.md) |
-
-## [OECD Economic Surveys: Indonesia 2026](https://doi.org/10.1787/88fb7181-en)
-
-Embargo date | Launch date
--------------|:------------:
-Thursday 26 November 2026 at 2:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Economic survey*
-* Format: *PDF*
-
-------
-
-## [OECD Capital Market Review of Viet Nam 2026](https://doi.org/10.1787/7a3aeb01-en)
-
-Embargo date | Launch date
--------------|:------------:
-Thursday 26 November 2026 at 8:30 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Directorate for Financial and Enterprise Affairs*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Book*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
+| *Sunday 29 November 2026 at 22:50* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [OECD primer on competition and AI inputs for G7 jurisdictions](https://doi.org/10.1787/30a34951-en)
 
