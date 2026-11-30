@@ -2,7 +2,28 @@
 
 Data generated on | |
 |:-----|------:|
-| *Sunday 29 November 2026 at 22:50* | [See embargoes by date](embargoes-by-date.md) |
+| *Monday 30 November 2026 at 23:17* | [See embargoes by date](embargoes-by-date.md) |
+
+## [Perspectives de l’économie et de la société numériques de l’OCDE 2026](https://doi.org/10.1787/f1d5f086-fr)
+
+Embargo date | Launch date
+-------------|:------------:
+Tuesday 1 December 2026 at 11:00 | no launch event
+
+### Status Information
+
+- [ ] FTI loaded
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Directorate for Science, Technology and Industry*
+* Language: *French*
+* Availability: *Forthcoming*
+* Type of publication: *Stand-alone monograph*
+* Format: *PDF*
+
+------
 
 ## [OECD primer on competition and AI inputs for G7 jurisdictions](https://doi.org/10.1787/30a34951-en)
 
@@ -75,12 +96,33 @@ Monday 7 December 2026 at 8:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Economics Department*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Stand-alone monograph*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
+
+------
+
+## [Critical Minerals, International Trade and Economic Security](https://doi.org/10.1787/78f969ed-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Monday 7 December 2026 at 13:00 | no launch event
+
+### Status Information
+
+- [ ] FTI loaded
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Trade and Agriculture Directorate*
 * Language: *English*
 * Availability: *Forthcoming*
 * Type of publication: *Stand-alone monograph*
@@ -159,16 +201,16 @@ Tuesday 8 December 2026 at 9:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Directorate for Employment, Labour and Social Affairs*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 

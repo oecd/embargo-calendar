@@ -2,8 +2,9 @@
 
 Data generated on | |
 |:-----|------:|
-| *Sunday 29 November 2026 at 22:50* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Monday 30 November 2026 at 23:17* | [See embargoes by publication](embargoes-by-publication.md) |
 
+* [1 December 2026](#1-december-2026)
 * [3 December 2026](#3-december-2026)
 * [4 December 2026](#4-december-2026)
 * [5 December 2026](#5-december-2026)
@@ -11,6 +12,31 @@ Data generated on | |
 * [8 December 2026](#8-december-2026)
 * [10 December 2026](#10-december-2026)
 * [17 December 2026](#17-december-2026)
+
+------
+
+# 1 December 2026
+
+## [Perspectives de l’économie et de la société numériques de l’OCDE 2026](https://doi.org/10.1787/f1d5f086-fr)
+
+Embargo date | Launch date
+-------------|:------------:
+Tuesday 1 December 2026 at 11:00 | no launch event
+
+### Status Information
+
+- [ ] FTI loaded
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Directorate for Science, Technology and Industry*
+* Language: *French*
+* Availability: *Forthcoming*
+* Type of publication: *Stand-alone monograph*
+* Format: *PDF*
+
+------
 
 ------
 
@@ -99,12 +125,33 @@ Monday 7 December 2026 at 8:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Economics Department*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Stand-alone monograph*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
+
+------
+
+## [Critical Minerals, International Trade and Economic Security](https://doi.org/10.1787/78f969ed-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Monday 7 December 2026 at 13:00 | no launch event
+
+### Status Information
+
+- [ ] FTI loaded
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Trade and Agriculture Directorate*
 * Language: *English*
 * Availability: *Forthcoming*
 * Type of publication: *Stand-alone monograph*
@@ -187,16 +234,16 @@ Tuesday 8 December 2026 at 9:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Directorate for Employment, Labour and Social Affairs*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
