@@ -2,26 +2,26 @@
 
 Data generated on | |
 |:-----|------:|
-| *Monday 30 November 2026 at 23:17* | [See embargoes by date](embargoes-by-date.md) |
+| *Tuesday 1 December 2026 at 23:15* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [Perspectives de l’économie et de la société numériques de l’OCDE 2026](https://doi.org/10.1787/f1d5f086-fr)
 
 Embargo date | Launch date
 -------------|:------------:
-Tuesday 1 December 2026 at 11:00 | no launch event
+Tuesday 1 December 2026 at 9:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Directorate for Science, Technology and Industry*
 * Language: *French*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
-* Format: *PDF*
+* Formats: *Paperback, PDF*
 
 ------
 
@@ -46,7 +46,7 @@ Thursday 3 December 2026 at 23:01 | no launch event
 
 ------
 
-## [OECD Economic Outlook, Volume 2026 Issue 2](https://doi.org/10.1787/7d1b78b8-en)
+## [OECD Economic Outlook, Volume 2026 Issue 2 - Growth Holds, but with Thinner Buffers](https://doi.org/10.1787/7d1b78b8-en)
 
 Embargo date | Launch date
 -------------|:------------:
@@ -61,6 +61,27 @@ Friday 4 December 2026 at 10:00 | no launch event
 
 * Directorate: *Economics Department*
 * Language: *English*
+* Availability: *Forthcoming*
+* Type of publication: *Issue*
+* Format: *PDF*
+
+------
+
+## [Perspectives économiques de l'OCDE, Volume 2026 Numéro 2 - La croissance résiste, mais les capacités d’absorption des chocs diminuent](https://doi.org/10.1787/c58a2ff8-fr)
+
+Embargo date | Launch date
+-------------|:------------:
+Friday 4 December 2026 at 10:00 | no launch event
+
+### Status Information
+
+- [ ] FTI loaded
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Economics Department*
+* Language: *French*
 * Availability: *Forthcoming*
 * Type of publication: *Issue*
 * Format: *PDF*
@@ -109,27 +130,6 @@ Monday 7 December 2026 at 8:00 | no launch event
 
 ------
 
-## [Critical Minerals, International Trade and Economic Security](https://doi.org/10.1787/78f969ed-en)
-
-Embargo date | Launch date
--------------|:------------:
-Monday 7 December 2026 at 13:00 | no launch event
-
-### Status Information
-
-- [ ] FTI loaded
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Trade and Agriculture Directorate*
-* Language: *English*
-* Availability: *Forthcoming*
-* Type of publication: *Stand-alone monograph*
-* Format: *PDF*
-
-------
-
 ## [Strategic Hospital Planning for High Value Health Systems](https://doi.org/10.1787/e82464dc-en)
 
 Embargo date | Launch date
@@ -138,16 +138,16 @@ Tuesday 8 December 2026 at 7:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Directorate for Employment, Labour and Social Affairs*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
@@ -172,6 +172,27 @@ Tuesday 8 December 2026 at 8:00 | no launch event
 
 ------
 
+## [Perspectives mondiales de l’investissement (version abrégée) - De profondes mutations, des gains incertains](https://doi.org/10.1787/bf585065-fr)
+
+Embargo date | Launch date
+-------------|:------------:
+Tuesday 8 December 2026 at 8:15 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Directorate for Financial and Enterprise Affairs*
+* Language: *French*
+* Availability: *Published*
+* Type of publication: *Stand-alone monograph*
+* Formats: *HTML, PDF, ZJCR, ZXML*
+
+------
+
 ## [Global Investment Outlook - Big Shifts, Uncertain Gains](https://doi.org/10.1787/77e85b04-en)
 
 Embargo date | Launch date
@@ -180,16 +201,16 @@ Tuesday 8 December 2026 at 8:15 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Directorate for Financial and Enterprise Affairs*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
@@ -337,5 +358,26 @@ Thursday 17 December 2026 at 9:00 | no launch event
 * Availability: *Forthcoming*
 * Type of publication: *Stand-alone monograph*
 * Format: *PDF*
+
+------
+
+## [Critical Minerals, International Trade and Economic Security](https://doi.org/10.1787/78f969ed-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 7 January 2027 at 13:00 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Trade and Agriculture Directorate*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Stand-alone monograph*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
