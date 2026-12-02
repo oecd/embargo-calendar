@@ -2,7 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Tuesday 1 December 2026 at 23:15* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Wednesday 2 December 2026 at 23:27* | [See embargoes by publication](embargoes-by-publication.md) |
 
 * [1 December 2026](#1-december-2026)
 * [3 December 2026](#3-december-2026)
@@ -42,6 +42,27 @@ Tuesday 1 December 2026 at 9:00 | no launch event
 ------
 
 # 3 December 2026
+
+## [International Development Co-operation Outlook - Aligning Purpose and Impact](https://doi.org/10.1787/84c05bf5-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 3 December 2026 at 14:30 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Development Co-operation Directorate*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Stand-alone monograph*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
+
+------
 
 ## [OECD primer on competition and AI inputs for G7 jurisdictions](https://doi.org/10.1787/30a34951-en)
 
@@ -323,16 +344,16 @@ Thursday 10 December 2026 at 10:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Centre for Tax Policy and Administration*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Book*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 

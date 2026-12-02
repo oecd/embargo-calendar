@@ -2,7 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Tuesday 1 December 2026 at 23:15* | [See embargoes by date](embargoes-by-date.md) |
+| *Wednesday 2 December 2026 at 23:27* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [Perspectives de l’économie et de la société numériques de l’OCDE 2026](https://doi.org/10.1787/f1d5f086-fr)
 
@@ -22,6 +22,27 @@ Tuesday 1 December 2026 at 9:00 | no launch event
 * Availability: *Published*
 * Type of publication: *Stand-alone monograph*
 * Formats: *Paperback, PDF*
+
+------
+
+## [International Development Co-operation Outlook - Aligning Purpose and Impact](https://doi.org/10.1787/84c05bf5-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 3 December 2026 at 14:30 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Development Co-operation Directorate*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Stand-alone monograph*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
@@ -285,16 +306,16 @@ Thursday 10 December 2026 at 10:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Centre for Tax Policy and Administration*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Book*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
