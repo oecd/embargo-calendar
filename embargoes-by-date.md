@@ -2,13 +2,14 @@
 
 Data generated on | |
 |:-----|------:|
-| *Thursday 3 December 2026 at 22:50* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Friday 4 December 2026 at 22:47* | [See embargoes by publication](embargoes-by-publication.md) |
 
 * [3 December 2026](#3-december-2026)
 * [4 December 2026](#4-december-2026)
 * [5 December 2026](#5-december-2026)
 * [7 December 2026](#7-december-2026)
 * [8 December 2026](#8-december-2026)
+* [9 December 2026](#9-december-2026)
 * [10 December 2026](#10-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
@@ -266,7 +267,53 @@ Tuesday 8 December 2026 at 9:00 | no launch event
 
 ------
 
+# 9 December 2026
+
+## [OECD Economic Surveys: Greece 2026](https://doi.org/10.1787/14edd919-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Wednesday 9 December 2026 at 8:30 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Economics Department*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Economic survey*
+* Format: *PDF*
+
+------
+
+------
+
 # 10 December 2026
+
+## [Global Landscape of Extended Producer Responsibility - Policies, Progress, Practice](https://doi.org/10.1787/cdab7f59-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 10 December 2026 at 8:00 | no launch event
+
+### Status Information
+
+- [ ] FTI loaded
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Environment Directorate*
+* Language: *English*
+* Availability: *Forthcoming*
+* Type of publication: *Stand-alone monograph*
+* Formats: *Paperback, PDF*
+
+------
 
 ## [Balanced regional development and national competitiveness - The case of Korea](https://doi.org/10.1787/be2902e0-en)
 
@@ -318,16 +365,16 @@ Thursday 10 December 2026 at 10:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Centre for Tax Policy and Administration*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Book*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
@@ -475,6 +522,27 @@ Thursday 10 December 2026 at 10:00 | no launch event
 * Availability: *Published*
 * Type of publication: *Short content*
 * Format: *PDF*
+
+------
+
+## [Statistiques des recettes publiques 2026 - Convergence des recettes fiscales](https://doi.org/10.1787/0bd17f68-fr)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 10 December 2026 at 10:00 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Centre for Tax Policy and Administration*
+* Language: *French*
+* Availability: *Published*
+* Type of publication: *Book*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
@@ -706,27 +774,6 @@ Thursday 10 December 2026 at 10:00 | no launch event
 * Availability: *Published*
 * Type of publication: *Short content*
 * Format: *PDF*
-
-------
-
-## [Global Landscape of Extended Producer Responsibility - Policies, Progress, Practice](https://doi.org/10.1787/cdab7f59-en)
-
-Embargo date | Launch date
--------------|:------------:
-Thursday 10 December 2026 at 10:00 | no launch event
-
-### Status Information
-
-- [ ] FTI loaded
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Environment Directorate*
-* Language: *English*
-* Availability: *Forthcoming*
-* Type of publication: *Stand-alone monograph*
-* Formats: *Paperback, PDF*
 
 ------
 
