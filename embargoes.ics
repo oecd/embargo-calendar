@@ -2,133 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//OECD Embargo Calendar//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:10.1787/84c05bf5-end3e649
-SUMMARY:[Stand-alone monograph] International De
- velopment Co-operation Outlook - Alignin
- g Purpose and Impact
-DESCRIPTION:*[Stand-alone monograph] International D
- evelopment Co-operation Outlook - Aligni
- ng Purpose and Impact*\n\nDirectorate: D
- evelopment Co-operation Directorate\nLan
- guage: English\nDOI: https://doi.org/10.
- 1787/84c05bf5-en\nPublication type: Stan
- d-alone monograph\nReleased as: HTML, Pa
- perback, PDF, ZJCR, ZXML\n\nEmbargo date
- /time: Thursday, 3 December 2026, 14:30 
- (GMT)\n\nOECD.org export: never\nFTI loa
- ded: ✓\n\nFor more information see: http
- s://oecd.github.io/embargo-calendar/emba
- rgoes-by-publication.html.\n\nPlease not
- e: This information was correct as of th
- is afternoon at 22:47, it is updated eac
- h night; therefore any subsequent update
- s may not yet be visible here. Also, ple
- ase be aware that the different released
-  media (PDF, HTML, etc.) are not necessa
- rily released at the same time. For comp
- lete and up-to-date information see here
- : http://kappa.oecd.org/v3/search?term=8
- 4c05bf5-en.
-DTSTAMP:20261204T224722Z
-DTSTART:20261203T143000Z
-DTEND:20261203T144500Z
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT48H
-REPEAT:1
-DURATION:PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder: [Stand-alone monograph] Intern
- ational Development Co-operation Outlook
-  - Aligning Purpose and Impact
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:10.1787/7d1b78b8-end3e2813
-SUMMARY:[Issue] OECD Economic Outlook, Volume 20
- 26 Issue 2 - Growth Holds, but with Thin
- ner Buffers
-DESCRIPTION:*[Issue] OECD Economic Outlook, Volume 2
- 026 Issue 2 - Growth Holds, but with Thi
- nner Buffers*\n\nDirectorate: Economics 
- Department\nLanguage: English\nDOI: http
- s://doi.org/10.1787/7d1b78b8-en\nPublica
- tion type: Issue\nReleased as: HTML, PDF
- , ZJCR, ZXML\n\nEmbargo date/time: Frida
- y, 4 December 2026, 10:00 (GMT)\n\nOECD.
- org export: never\nFTI loaded: ✓\n\nFor 
- more information see: https://oecd.githu
- b.io/embargo-calendar/embargoes-by-publi
- cation.html.\n\nPlease note: This inform
- ation was correct as of this afternoon a
- t 22:47, it is updated each night; there
- fore any subsequent updates may not yet 
- be visible here. Also, please be aware t
- hat the different released media (PDF, H
- TML, etc.) are not necessarily released 
- at the same time. For complete and up-to
- -date information see here: http://kappa
- .oecd.org/v3/search?term=7d1b78b8-en.
-DTSTAMP:20261204T224722Z
-DTSTART:20261204T100000Z
-DTEND:20261204T101500Z
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT48H
-REPEAT:1
-DURATION:PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder: [Issue] OECD Economic Outlook,
-  Volume 2026 Issue 2 - Growth Holds, but
-  with Thinner Buffers
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:10.1787/c58a2ff8-frd3e4183
-SUMMARY:[Issue] Perspectives économiques de l'OC
- DE, Volume 2026 Numéro 2 - La croissance
-  résiste, mais les capacités d’absorptio
- n des chocs diminuent
-DESCRIPTION:*[Issue] Perspectives économiques de l'O
- CDE, Volume 2026 Numéro 2 - La croissanc
- e résiste, mais les capacités d’absorpti
- on des chocs diminuent*\n\nDirectorate: 
- Economics Department\nLanguage: French\n
- DOI: https://doi.org/10.1787/c58a2ff8-fr
- \nPublication type: Issue\nReleased as: 
- HTML, Paperback, PDF, ZJCR, ZXML\n\nEmba
- rgo date/time: Friday, 4 December 2026, 
- 10:00 (GMT)\n\nOECD.org export: never\nF
- TI loaded: ✓\n\nFor more information see
- : https://oecd.github.io/embargo-calenda
- r/embargoes-by-publication.html.\n\nPlea
- se note: This information was correct as
-  of this afternoon at 22:47, it is updat
- ed each night; therefore any subsequent 
- updates may not yet be visible here. Als
- o, please be aware that the different re
- leased media (PDF, HTML, etc.) are not n
- ecessarily released at the same time. Fo
- r complete and up-to-date information se
- e here: http://kappa.oecd.org/v3/search?
- term=c58a2ff8-fr.
-DTSTAMP:20261204T224722Z
-DTSTART:20261204T100000Z
-DTEND:20261204T101500Z
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT48H
-REPEAT:1
-DURATION:PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder: [Issue] Perspectives économiqu
- es de l'OCDE, Volume 2026 Numéro 2 - La 
- croissance résiste, mais les capacités d
- ’absorption des chocs diminuent
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:10.1787/ca38ae70-end3e4500
+UID:10.1787/ca38ae70-end3e63
 SUMMARY:[Book] Competitiveness Outlook 2026: Arm
  enia, Republic of Moldova, Ukraine
 DESCRIPTION:*[Book] Competitiveness Outlook 2026: Ar
@@ -152,7 +26,7 @@ DESCRIPTION:*[Book] Competitiveness Outlook 2026: Ar
  e time. For complete and up-to-date info
  rmation see here: http://kappa.oecd.org/
  v3/search?term=ca38ae70-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261205T230000Z
 DTEND:20261205T231500Z
 TRANSP:TRANSPARENT
@@ -167,7 +41,7 @@ DESCRIPTION:Reminder: [Book] Competitiveness Outlook
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/122288e5-end3e4924
+UID:10.1787/122288e5-end3e487
 SUMMARY:[Stand-alone monograph] Assessing Progre
  ss Towards the Nordic Vision 2030
 DESCRIPTION:*[Stand-alone monograph] Assessing Progr
@@ -192,7 +66,7 @@ DESCRIPTION:*[Stand-alone monograph] Assessing Progr
  nd up-to-date information see here: http
  ://kappa.oecd.org/v3/search?term=122288e
  5-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261207T080000Z
 DTEND:20261207T081500Z
 TRANSP:TRANSPARENT
@@ -207,7 +81,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Assess
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/78f969ed-end3e5456
+UID:10.1787/78f969ed-end3e1019
 SUMMARY:[Stand-alone monograph] Critical Mineral
  s, International Trade and Economic Secu
  rity
@@ -233,7 +107,7 @@ DESCRIPTION:*[Stand-alone monograph] Critical Minera
  same time. For complete and up-to-date i
  nformation see here: http://kappa.oecd.o
  rg/v3/search?term=78f969ed-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261207T130000Z
 DTEND:20261207T131500Z
 TRANSP:TRANSPARENT
@@ -248,7 +122,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Critic
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/e82464dc-end3e6677
+UID:10.1787/e82464dc-end3e2240
 SUMMARY:[Stand-alone monograph] Strategic Hospit
  al Planning for High Value Health System
  s
@@ -275,7 +149,7 @@ DESCRIPTION:*[Stand-alone monograph] Strategic Hospi
   and up-to-date information see here: ht
  tp://kappa.oecd.org/v3/search?term=e8246
  4dc-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261208T070000Z
 DTEND:20261208T071500Z
 TRANSP:TRANSPARENT
@@ -290,7 +164,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Strate
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/60dfcafb-end3e8058
+UID:10.1787/60dfcafb-end3e3621
 SUMMARY:[Book] OECD Review of Digital Education 
  Policy in Lithuania
 DESCRIPTION:*[Book] OECD Review of Digital Education
@@ -314,7 +188,7 @@ DESCRIPTION:*[Book] OECD Review of Digital Education
   same time. For complete and up-to-date 
  information see here: http://kappa.oecd.
  org/v3/search?term=60dfcafb-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261208T080000Z
 DTEND:20261208T081500Z
 TRANSP:TRANSPARENT
@@ -328,7 +202,7 @@ DESCRIPTION:Reminder: [Book] OECD Review of Digital
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/bf585065-frd3e8379
+UID:10.1787/bf585065-frd3e3942
 SUMMARY:[Stand-alone monograph] Perspectives mon
  diales de l’investissement (version abré
  gée) - De profondes mutations, des gains
@@ -356,7 +230,7 @@ DESCRIPTION:*[Stand-alone monograph] Perspectives mo
  ed at the same time. For complete and up
  -to-date information see here: http://ka
  ppa.oecd.org/v3/search?term=bf585065-fr.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261208T081500Z
 DTEND:20261208T083000Z
 TRANSP:TRANSPARENT
@@ -372,7 +246,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Perspe
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/77e85b04-end3e9124
+UID:10.1787/77e85b04-end3e4687
 SUMMARY:[Stand-alone monograph] Global Investmen
  t Outlook - Big Shifts, Uncertain Gains
 DESCRIPTION:*[Stand-alone monograph] Global Investme
@@ -397,7 +271,7 @@ DESCRIPTION:*[Stand-alone monograph] Global Investme
  ed at the same time. For complete and up
  -to-date information see here: http://ka
  ppa.oecd.org/v3/search?term=77e85b04-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261208T081500Z
 DTEND:20261208T083000Z
 TRANSP:TRANSPARENT
@@ -412,7 +286,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Global
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/a12f5525-end3e9870
+UID:10.1787/a12f5525-end3e5433
 SUMMARY:[Stand-alone monograph] Strengthening Wo
  men’s Economic Self-Sufficiency in Germa
  ny
@@ -439,7 +313,7 @@ DESCRIPTION:*[Stand-alone monograph] Strengthening W
  e and up-to-date information see here: h
  ttp://kappa.oecd.org/v3/search?term=a12f
  5525-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261208T090000Z
 DTEND:20261208T091500Z
 TRANSP:TRANSPARENT
@@ -454,7 +328,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Streng
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/14edd919-end3e10081
+UID:10.1787/14edd919-end3e5644
 SUMMARY:[Economic survey] OECD Economic Surveys:
   Greece 2026
 DESCRIPTION:*[Economic survey] OECD Economic Surveys
@@ -477,7 +351,7 @@ DESCRIPTION:*[Economic survey] OECD Economic Surveys
  e same time. For complete and up-to-date
   information see here: http://kappa.oecd
  .org/v3/search?term=14edd919-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261209T083000Z
 DTEND:20261209T084500Z
 TRANSP:TRANSPARENT
@@ -491,7 +365,7 @@ DESCRIPTION:Reminder: [Economic survey] OECD Economi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/cdab7f59-end3e10189
+UID:10.1787/cdab7f59-end3e5752
 SUMMARY:[Stand-alone monograph] Global Landscape
   of Extended Producer Responsibility - P
  olicies, Progress, Practice
@@ -517,7 +391,7 @@ DESCRIPTION:*[Stand-alone monograph] Global Landscap
  e time. For complete and up-to-date info
  rmation see here: http://kappa.oecd.org/
  v3/search?term=cdab7f59-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T080000Z
 DTEND:20261210T081500Z
 TRANSP:TRANSPARENT
@@ -532,7 +406,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Global
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/be2902e0-end3e10242
+UID:10.1787/be2902e0-end3e5805
 SUMMARY:[Working paper] Balanced regional develo
  pment and national competitiveness - The
   case of Korea
@@ -558,7 +432,7 @@ DESCRIPTION:*[Working paper] Balanced regional devel
  time. For complete and up-to-date inform
  ation see here: http://kappa.oecd.org/v3
  /search?term=be2902e0-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T080000Z
 DTEND:20261210T081500Z
 TRANSP:TRANSPARENT
@@ -573,7 +447,7 @@ DESCRIPTION:Reminder: [Working paper] Balanced regio
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/402b9695-end3e10349
+UID:10.1787/402b9695-end3e5912
 SUMMARY:[Short content] Denmark
 DESCRIPTION:*[Short content] Denmark*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -595,7 +469,7 @@ DESCRIPTION:*[Short content] Denmark*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=402b9695-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -608,7 +482,7 @@ DESCRIPTION:Reminder: [Short content] Denmark
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/a8a96038-end3e10402
+UID:10.1787/a8a96038-end3e5965
 SUMMARY:[Book] Revenue Statistics 2026 - Converg
  ence of Tax Revenues
 DESCRIPTION:*[Book] Revenue Statistics 2026 - Conver
@@ -632,7 +506,7 @@ DESCRIPTION:*[Book] Revenue Statistics 2026 - Conver
  d at the same time. For complete and up-
  to-date information see here: http://kap
  pa.oecd.org/v3/search?term=a8a96038-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -646,7 +520,7 @@ DESCRIPTION:Reminder: [Book] Revenue Statistics 2026
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/1597a636-end3e10564
+UID:10.1787/1597a636-end3e6127
 SUMMARY:[Book] Consumption Tax Trends 2026 - VAT
  /GST and Excise, Core Features and Trend
  s
@@ -672,7 +546,7 @@ DESCRIPTION:*[Book] Consumption Tax Trends 2026 - VA
   For complete and up-to-date information
   see here: http://kappa.oecd.org/v3/sear
  ch?term=1597a636-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -687,7 +561,7 @@ DESCRIPTION:Reminder: [Book] Consumption Tax Trends
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/513b16ee-end3e10618
+UID:10.1787/513b16ee-end3e6181
 SUMMARY:[Short content] New Zealand
 DESCRIPTION:*[Short content] New Zealand*\n\nDirecto
  rate: Centre for Tax Policy and Administ
@@ -709,7 +583,7 @@ DESCRIPTION:*[Short content] New Zealand*\n\nDirecto
   time. For complete and up-to-date infor
  mation see here: http://kappa.oecd.org/v
  3/search?term=513b16ee-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -722,7 +596,7 @@ DESCRIPTION:Reminder: [Short content] New Zealand
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/1663c3fd-end3e10778
+UID:10.1787/1663c3fd-end3e6341
 SUMMARY:[Short content] Hungary
 DESCRIPTION:*[Short content] Hungary*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -744,7 +618,7 @@ DESCRIPTION:*[Short content] Hungary*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=1663c3fd-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -757,7 +631,7 @@ DESCRIPTION:Reminder: [Short content] Hungary
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/66b10598-end3e10884
+UID:10.1787/66b10598-end3e6447
 SUMMARY:[Short content] Korea
 DESCRIPTION:*[Short content] Korea*\n\nDirectorate: 
  Centre for Tax Policy and Administration
@@ -779,7 +653,7 @@ DESCRIPTION:*[Short content] Korea*\n\nDirectorate:
   For complete and up-to-date information
   see here: http://kappa.oecd.org/v3/sear
  ch?term=66b10598-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -792,7 +666,7 @@ DESCRIPTION:Reminder: [Short content] Korea
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/4f691f81-end3e10937
+UID:10.1787/4f691f81-end3e6500
 SUMMARY:[Short content] Norway
 DESCRIPTION:*[Short content] Norway*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -814,7 +688,7 @@ DESCRIPTION:*[Short content] Norway*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=4f691f81-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -827,7 +701,7 @@ DESCRIPTION:Reminder: [Short content] Norway
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/41a09cb4-end3e10990
+UID:10.1787/41a09cb4-end3e6553
 SUMMARY:[Short content] Finland
 DESCRIPTION:*[Short content] Finland*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -849,7 +723,7 @@ DESCRIPTION:*[Short content] Finland*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=41a09cb4-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -862,7 +736,7 @@ DESCRIPTION:Reminder: [Short content] Finland
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/27648ca8-end3e11043
+UID:10.1787/27648ca8-end3e6606
 SUMMARY:[Short content] Portugal
 DESCRIPTION:*[Short content] Portugal*\n\nDirectorat
  e: Centre for Tax Policy and Administrat
@@ -884,7 +758,7 @@ DESCRIPTION:*[Short content] Portugal*\n\nDirectorat
  me. For complete and up-to-date informat
  ion see here: http://kappa.oecd.org/v3/s
  earch?term=27648ca8-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -897,7 +771,7 @@ DESCRIPTION:Reminder: [Short content] Portugal
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/0bd17f68-frd3e11257
+UID:10.1787/0bd17f68-frd3e6820
 SUMMARY:[Book] Statistiques des recettes publiqu
  es 2026 - Convergence des recettes fisca
  les
@@ -923,7 +797,7 @@ DESCRIPTION:*[Book] Statistiques des recettes publiq
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=0bd17f68-fr.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -938,7 +812,7 @@ DESCRIPTION:Reminder: [Book] Statistiques des recett
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/c900013b-end3e11471
+UID:10.1787/c900013b-end3e7034
 SUMMARY:[Short content] Colombia
 DESCRIPTION:*[Short content] Colombia*\n\nDirectorat
  e: Centre for Tax Policy and Administrat
@@ -960,7 +834,7 @@ DESCRIPTION:*[Short content] Colombia*\n\nDirectorat
  me. For complete and up-to-date informat
  ion see here: http://kappa.oecd.org/v3/s
  earch?term=c900013b-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -973,7 +847,7 @@ DESCRIPTION:Reminder: [Short content] Colombia
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/b378e38e-end3e11524
+UID:10.1787/b378e38e-end3e7087
 SUMMARY:[Short content] Poland
 DESCRIPTION:*[Short content] Poland*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -995,7 +869,7 @@ DESCRIPTION:*[Short content] Poland*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=b378e38e-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1008,7 +882,7 @@ DESCRIPTION:Reminder: [Short content] Poland
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/d1785fbd-end3e11577
+UID:10.1787/d1785fbd-end3e7140
 SUMMARY:[Short content] Canada
 DESCRIPTION:*[Short content] Canada*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -1030,7 +904,7 @@ DESCRIPTION:*[Short content] Canada*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=d1785fbd-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1043,7 +917,7 @@ DESCRIPTION:Reminder: [Short content] Canada
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/cf3e791f-end3e11684
+UID:10.1787/cf3e791f-end3e7247
 SUMMARY:[Short content] Italy
 DESCRIPTION:*[Short content] Italy*\n\nDirectorate: 
  Centre for Tax Policy and Administration
@@ -1065,7 +939,7 @@ DESCRIPTION:*[Short content] Italy*\n\nDirectorate:
   For complete and up-to-date information
   see here: http://kappa.oecd.org/v3/sear
  ch?term=cf3e791f-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1078,7 +952,7 @@ DESCRIPTION:Reminder: [Short content] Italy
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/68573a39-end3e11738
+UID:10.1787/68573a39-end3e7301
 SUMMARY:[Short content] Türkiye
 DESCRIPTION:*[Short content] Türkiye*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -1100,7 +974,7 @@ DESCRIPTION:*[Short content] Türkiye*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=68573a39-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1113,7 +987,7 @@ DESCRIPTION:Reminder: [Short content] Türkiye
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/6cd04ca0-end3e11791
+UID:10.1787/6cd04ca0-end3e7354
 SUMMARY:[Short content] Austria
 DESCRIPTION:*[Short content] Austria*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -1135,7 +1009,7 @@ DESCRIPTION:*[Short content] Austria*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=6cd04ca0-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1148,7 +1022,7 @@ DESCRIPTION:Reminder: [Short content] Austria
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/d5953936-end3e11897
+UID:10.1787/d5953936-end3e7460
 SUMMARY:[Short content] Israel
 DESCRIPTION:*[Short content] Israel*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -1170,7 +1044,7 @@ DESCRIPTION:*[Short content] Israel*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=d5953936-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1183,7 +1057,7 @@ DESCRIPTION:Reminder: [Short content] Israel
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/0961bf97-end3e12003
+UID:10.1787/0961bf97-end3e7566
 SUMMARY:[Short content] Ireland
 DESCRIPTION:*[Short content] Ireland*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -1205,7 +1079,7 @@ DESCRIPTION:*[Short content] Ireland*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=0961bf97-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1218,7 +1092,7 @@ DESCRIPTION:Reminder: [Short content] Ireland
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/6dc35410-end3e12111
+UID:10.1787/6dc35410-end3e7674
 SUMMARY:[Short content] Belgium
 DESCRIPTION:*[Short content] Belgium*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -1240,7 +1114,7 @@ DESCRIPTION:*[Short content] Belgium*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=6dc35410-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1253,7 +1127,7 @@ DESCRIPTION:Reminder: [Short content] Belgium
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/afc986ee-end3e12217
+UID:10.1787/afc986ee-end3e7780
 SUMMARY:[Short content] Spain
 DESCRIPTION:*[Short content] Spain*\n\nDirectorate: 
  Centre for Tax Policy and Administration
@@ -1275,7 +1149,7 @@ DESCRIPTION:*[Short content] Spain*\n\nDirectorate:
   For complete and up-to-date information
   see here: http://kappa.oecd.org/v3/sear
  ch?term=afc986ee-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1288,7 +1162,7 @@ DESCRIPTION:Reminder: [Short content] Spain
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/efddc803-end3e12323
+UID:10.1787/efddc803-end3e7886
 SUMMARY:[Short content] Iceland
 DESCRIPTION:*[Short content] Iceland*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -1310,7 +1184,7 @@ DESCRIPTION:*[Short content] Iceland*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=efddc803-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1323,7 +1197,7 @@ DESCRIPTION:Reminder: [Short content] Iceland
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/d8a449f2-end3e12643
+UID:10.1787/d8a449f2-end3e8206
 SUMMARY:[Short content] United States
 DESCRIPTION:*[Short content] United States*\n\nDirec
  torate: Centre for Tax Policy and Admini
@@ -1345,7 +1219,7 @@ DESCRIPTION:*[Short content] United States*\n\nDirec
  me time. For complete and up-to-date inf
  ormation see here: http://kappa.oecd.org
  /v3/search?term=d8a449f2-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1358,7 +1232,7 @@ DESCRIPTION:Reminder: [Short content] United States
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/b2e2e032-end3e12697
+UID:10.1787/b2e2e032-end3e8260
 SUMMARY:[Short content] Costa Rica
 DESCRIPTION:*[Short content] Costa Rica*\n\nDirector
  ate: Centre for Tax Policy and Administr
@@ -1380,7 +1254,7 @@ DESCRIPTION:*[Short content] Costa Rica*\n\nDirector
  time. For complete and up-to-date inform
  ation see here: http://kappa.oecd.org/v3
  /search?term=b2e2e032-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1393,7 +1267,7 @@ DESCRIPTION:Reminder: [Short content] Costa Rica
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/f0e66eb7-end3e12750
+UID:10.1787/f0e66eb7-end3e8313
 SUMMARY:[Short content] Czechia
 DESCRIPTION:*[Short content] Czechia*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -1415,7 +1289,7 @@ DESCRIPTION:*[Short content] Czechia*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=f0e66eb7-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1428,7 +1302,7 @@ DESCRIPTION:Reminder: [Short content] Czechia
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/8ef928eb-end3e12856
+UID:10.1787/8ef928eb-end3e8419
 SUMMARY:[Short content] Slovak Republic
 DESCRIPTION:*[Short content] Slovak Republic*\n\nDir
  ectorate: Centre for Tax Policy and Admi
@@ -1450,7 +1324,7 @@ DESCRIPTION:*[Short content] Slovak Republic*\n\nDir
  same time. For complete and up-to-date i
  nformation see here: http://kappa.oecd.o
  rg/v3/search?term=8ef928eb-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1464,7 +1338,7 @@ DESCRIPTION:Reminder: [Short content] Slovak Republi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/e079aa27-end3e12909
+UID:10.1787/e079aa27-end3e8472
 SUMMARY:[Short content] Luxembourg
 DESCRIPTION:*[Short content] Luxembourg*\n\nDirector
  ate: Centre for Tax Policy and Administr
@@ -1486,7 +1360,7 @@ DESCRIPTION:*[Short content] Luxembourg*\n\nDirector
  time. For complete and up-to-date inform
  ation see here: http://kappa.oecd.org/v3
  /search?term=e079aa27-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1499,7 +1373,7 @@ DESCRIPTION:Reminder: [Short content] Luxembourg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/608de7e3-end3e12962
+UID:10.1787/608de7e3-end3e8525
 SUMMARY:[Short content] Mexico
 DESCRIPTION:*[Short content] Mexico*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -1521,7 +1395,7 @@ DESCRIPTION:*[Short content] Mexico*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=608de7e3-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1534,7 +1408,7 @@ DESCRIPTION:Reminder: [Short content] Mexico
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/16c4e18c-end3e13123
+UID:10.1787/16c4e18c-end3e8686
 SUMMARY:[Short content] France
 DESCRIPTION:*[Short content] France*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -1556,7 +1430,7 @@ DESCRIPTION:*[Short content] France*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=16c4e18c-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1569,7 +1443,7 @@ DESCRIPTION:Reminder: [Short content] France
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/77af4c12-end3e13176
+UID:10.1787/77af4c12-end3e8739
 SUMMARY:[Short content] Chile
 DESCRIPTION:*[Short content] Chile*\n\nDirectorate: 
  Centre for Tax Policy and Administration
@@ -1591,7 +1465,7 @@ DESCRIPTION:*[Short content] Chile*\n\nDirectorate:
   For complete and up-to-date information
   see here: http://kappa.oecd.org/v3/sear
  ch?term=77af4c12-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1604,7 +1478,7 @@ DESCRIPTION:Reminder: [Short content] Chile
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/8d0fad38-end3e13229
+UID:10.1787/8d0fad38-end3e8792
 SUMMARY:[Short content] United Kingdom
 DESCRIPTION:*[Short content] United Kingdom*\n\nDire
  ctorate: Centre for Tax Policy and Admin
@@ -1626,7 +1500,7 @@ DESCRIPTION:*[Short content] United Kingdom*\n\nDire
  ame time. For complete and up-to-date in
  formation see here: http://kappa.oecd.or
  g/v3/search?term=8d0fad38-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1639,7 +1513,7 @@ DESCRIPTION:Reminder: [Short content] United Kingdom
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/dedfd650-end3e13336
+UID:10.1787/dedfd650-end3e8899
 SUMMARY:[Short content] Lithuania
 DESCRIPTION:*[Short content] Lithuania*\n\nDirectora
  te: Centre for Tax Policy and Administra
@@ -1661,7 +1535,7 @@ DESCRIPTION:*[Short content] Lithuania*\n\nDirectora
  ime. For complete and up-to-date informa
  tion see here: http://kappa.oecd.org/v3/
  search?term=dedfd650-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1674,7 +1548,7 @@ DESCRIPTION:Reminder: [Short content] Lithuania
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/69bb7516-end3e13389
+UID:10.1787/69bb7516-end3e8952
 SUMMARY:[Short content] Sweden
 DESCRIPTION:*[Short content] Sweden*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -1696,7 +1570,7 @@ DESCRIPTION:*[Short content] Sweden*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=69bb7516-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1709,7 +1583,7 @@ DESCRIPTION:Reminder: [Short content] Sweden
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/08ae2754-end3e13655
+UID:10.1787/08ae2754-end3e9218
 SUMMARY:[Short content] Japan
 DESCRIPTION:*[Short content] Japan*\n\nDirectorate: 
  Centre for Tax Policy and Administration
@@ -1731,7 +1605,7 @@ DESCRIPTION:*[Short content] Japan*\n\nDirectorate:
   For complete and up-to-date information
   see here: http://kappa.oecd.org/v3/sear
  ch?term=08ae2754-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1744,7 +1618,7 @@ DESCRIPTION:Reminder: [Short content] Japan
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/70498fa0-end3e13867
+UID:10.1787/70498fa0-end3e9430
 SUMMARY:[Short content] Netherlands
 DESCRIPTION:*[Short content] Netherlands*\n\nDirecto
  rate: Centre for Tax Policy and Administ
@@ -1766,7 +1640,7 @@ DESCRIPTION:*[Short content] Netherlands*\n\nDirecto
   time. For complete and up-to-date infor
  mation see here: http://kappa.oecd.org/v
  3/search?term=70498fa0-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1779,7 +1653,7 @@ DESCRIPTION:Reminder: [Short content] Netherlands
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/e5ea8761-end3e13920
+UID:10.1787/e5ea8761-end3e9483
 SUMMARY:[Short content] Greece
 DESCRIPTION:*[Short content] Greece*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -1801,7 +1675,7 @@ DESCRIPTION:*[Short content] Greece*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=e5ea8761-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1814,7 +1688,7 @@ DESCRIPTION:Reminder: [Short content] Greece
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/84f0921c-end3e13974
+UID:10.1787/84f0921c-end3e9537
 SUMMARY:[Short content] Estonia
 DESCRIPTION:*[Short content] Estonia*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -1836,7 +1710,7 @@ DESCRIPTION:*[Short content] Estonia*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=84f0921c-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1849,7 +1723,7 @@ DESCRIPTION:Reminder: [Short content] Estonia
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/44c3dcef-end3e14027
+UID:10.1787/44c3dcef-end3e9590
 SUMMARY:[Short content] Slovenia
 DESCRIPTION:*[Short content] Slovenia*\n\nDirectorat
  e: Centre for Tax Policy and Administrat
@@ -1871,7 +1745,7 @@ DESCRIPTION:*[Short content] Slovenia*\n\nDirectorat
  me. For complete and up-to-date informat
  ion see here: http://kappa.oecd.org/v3/s
  earch?term=44c3dcef-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1884,7 +1758,7 @@ DESCRIPTION:Reminder: [Short content] Slovenia
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/65e24eec-end3e14134
+UID:10.1787/65e24eec-end3e9697
 SUMMARY:[Short content] Latvia
 DESCRIPTION:*[Short content] Latvia*\n\nDirectorate:
   Centre for Tax Policy and Administratio
@@ -1906,7 +1780,7 @@ DESCRIPTION:*[Short content] Latvia*\n\nDirectorate:
  . For complete and up-to-date informatio
  n see here: http://kappa.oecd.org/v3/sea
  rch?term=65e24eec-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1919,7 +1793,7 @@ DESCRIPTION:Reminder: [Short content] Latvia
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/dacf67c9-end3e14241
+UID:10.1787/dacf67c9-end3e9804
 SUMMARY:[Short content] Switzerland
 DESCRIPTION:*[Short content] Switzerland*\n\nDirecto
  rate: Centre for Tax Policy and Administ
@@ -1941,7 +1815,7 @@ DESCRIPTION:*[Short content] Switzerland*\n\nDirecto
   time. For complete and up-to-date infor
  mation see here: http://kappa.oecd.org/v
  3/search?term=dacf67c9-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1954,7 +1828,7 @@ DESCRIPTION:Reminder: [Short content] Switzerland
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/6c9f74b3-end3e14508
+UID:10.1787/6c9f74b3-end3e10071
 SUMMARY:[Short content] Germany
 DESCRIPTION:*[Short content] Germany*\n\nDirectorate
  : Centre for Tax Policy and Administrati
@@ -1976,7 +1850,7 @@ DESCRIPTION:*[Short content] Germany*\n\nDirectorate
  e. For complete and up-to-date informati
  on see here: http://kappa.oecd.org/v3/se
  arch?term=6c9f74b3-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -1989,7 +1863,7 @@ DESCRIPTION:Reminder: [Short content] Germany
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/adeb2aae-end3e14561
+UID:10.1787/adeb2aae-end3e10124
 SUMMARY:[Short content] Australia
 DESCRIPTION:*[Short content] Australia*\n\nDirectora
  te: Centre for Tax Policy and Administra
@@ -2011,7 +1885,7 @@ DESCRIPTION:*[Short content] Australia*\n\nDirectora
  ime. For complete and up-to-date informa
  tion see here: http://kappa.oecd.org/v3/
  search?term=adeb2aae-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261210T100000Z
 DTEND:20261210T101500Z
 TRANSP:TRANSPARENT
@@ -2024,7 +1898,7 @@ DESCRIPTION:Reminder: [Short content] Australia
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/8d03a19e-end3e14877
+UID:10.1787/8d03a19e-end3e10440
 SUMMARY:[Stand-alone monograph] Supporting Inves
  tment in Energy Efficiency and Digitalis
  ation in Italy - Evidence from the Evalu
@@ -2052,7 +1926,7 @@ DESCRIPTION:*[Stand-alone monograph] Supporting Inve
  ime. For complete and up-to-date informa
  tion see here: http://kappa.oecd.org/v3/
  search?term=8d03a19e-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261217T080000Z
 DTEND:20261217T081500Z
 TRANSP:TRANSPARENT
@@ -2069,7 +1943,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Suppor
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/9491ba42-end3e14931
+UID:10.1787/9491ba42-end3e10494
 SUMMARY:[Stand-alone monograph] Building a Quali
  ty Framework for Better Long-Term Care i
  n Poland
@@ -2095,7 +1969,7 @@ DESCRIPTION:*[Stand-alone monograph] Building a Qual
  e time. For complete and up-to-date info
  rmation see here: http://kappa.oecd.org/
  v3/search?term=9491ba42-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20261217T090000Z
 DTEND:20261217T091500Z
 TRANSP:TRANSPARENT
@@ -2110,7 +1984,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Buildi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/3df37c8e-end3e15461
+UID:10.1787/3df37c8e-end3e11024
 SUMMARY:[Book] OECD Tax Policy Reviews: Costa Ri
  ca 2027
 DESCRIPTION:*[Book] OECD Tax Policy Reviews: Costa R
@@ -2133,7 +2007,7 @@ DESCRIPTION:*[Book] OECD Tax Policy Reviews: Costa R
  t the same time. For complete and up-to-
  date information see here: http://kappa.
  oecd.org/v3/search?term=3df37c8e-en.
-DTSTAMP:20261204T224722Z
+DTSTAMP:20261206T224716Z
 DTSTART:20270114T150000Z
 DTEND:20270114T151500Z
 TRANSP:TRANSPARENT

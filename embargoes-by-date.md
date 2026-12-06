@@ -2,10 +2,8 @@
 
 Data generated on | |
 |:-----|------:|
-| *Friday 4 December 2026 at 22:47* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Sunday 6 December 2026 at 22:47* | [See embargoes by publication](embargoes-by-publication.md) |
 
-* [3 December 2026](#3-december-2026)
-* [4 December 2026](#4-december-2026)
 * [5 December 2026](#5-december-2026)
 * [7 December 2026](#7-december-2026)
 * [8 December 2026](#8-december-2026)
@@ -13,77 +11,6 @@ Data generated on | |
 * [10 December 2026](#10-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
-
-------
-
-# 3 December 2026
-
-## [International Development Co-operation Outlook - Aligning Purpose and Impact](https://doi.org/10.1787/84c05bf5-en)
-
-Embargo date | Launch date
--------------|:------------:
-Thursday 3 December 2026 at 14:30 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Development Co-operation Directorate*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
-
-------
-
-# 4 December 2026
-
-## [OECD Economic Outlook, Volume 2026 Issue 2 - Growth Holds, but with Thinner Buffers](https://doi.org/10.1787/7d1b78b8-en)
-
-Embargo date | Launch date
--------------|:------------:
-Friday 4 December 2026 at 10:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Issue*
-* Formats: *HTML, PDF, ZJCR, ZXML*
-
-------
-
-## [Perspectives économiques de l'OCDE, Volume 2026 Numéro 2 - La croissance résiste, mais les capacités d’absorption des chocs diminuent](https://doi.org/10.1787/c58a2ff8-fr)
-
-Embargo date | Launch date
--------------|:------------:
-Friday 4 December 2026 at 10:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *French*
-* Availability: *Published*
-* Type of publication: *Issue*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
 
 ------
 

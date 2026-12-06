@@ -2,70 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Friday 4 December 2026 at 22:47* | [See embargoes by date](embargoes-by-date.md) |
-
-## [International Development Co-operation Outlook - Aligning Purpose and Impact](https://doi.org/10.1787/84c05bf5-en)
-
-Embargo date | Launch date
--------------|:------------:
-Thursday 3 December 2026 at 14:30 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Development Co-operation Directorate*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
-
-## [OECD Economic Outlook, Volume 2026 Issue 2 - Growth Holds, but with Thinner Buffers](https://doi.org/10.1787/7d1b78b8-en)
-
-Embargo date | Launch date
--------------|:------------:
-Friday 4 December 2026 at 10:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Issue*
-* Formats: *HTML, PDF, ZJCR, ZXML*
-
-------
-
-## [Perspectives économiques de l'OCDE, Volume 2026 Numéro 2 - La croissance résiste, mais les capacités d’absorption des chocs diminuent](https://doi.org/10.1787/c58a2ff8-fr)
-
-Embargo date | Launch date
--------------|:------------:
-Friday 4 December 2026 at 10:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *French*
-* Availability: *Published*
-* Type of publication: *Issue*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
+| *Sunday 6 December 2026 at 22:47* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [Competitiveness Outlook 2026: Armenia, Republic of Moldova, Ukraine](https://doi.org/10.1787/ca38ae70-en)
 
