@@ -2,13 +2,14 @@
 
 Data generated on | |
 |:-----|------:|
-| *Sunday 6 December 2026 at 22:47* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Monday 7 December 2026 at 22:48* | [See embargoes by publication](embargoes-by-publication.md) |
 
 * [5 December 2026](#5-december-2026)
 * [7 December 2026](#7-december-2026)
 * [8 December 2026](#8-december-2026)
 * [9 December 2026](#9-december-2026)
 * [10 December 2026](#10-december-2026)
+* [14 December 2026](#14-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
 
@@ -1126,6 +1127,31 @@ Thursday 10 December 2026 at 10:00 | no launch event
 
 ------
 
+# 14 December 2026
+
+## [OECD Development Co‑operation Peer Reviews: Japan 2026](https://doi.org/10.1787/69ce68c8-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Monday 14 December 2026 at 7:00 | no launch event
+
+### Status Information
+
+- [ ] FTI loaded
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Development Co-operation Directorate*
+* Language: *English*
+* Availability: *Forthcoming*
+* Type of publication: *Book*
+* Format: *PDF*
+
+------
+
+------
+
 # 17 December 2026
 
 ## [Supporting Investment in Energy Efficiency and Digitalisation in Italy - Evidence from the Evaluation of the Transition 5.0 Tax Credit](https://doi.org/10.1787/8d03a19e-en)
@@ -1136,14 +1162,14 @@ Thursday 17 December 2026 at 8:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Economics Department*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
 * Format: *PDF*
 

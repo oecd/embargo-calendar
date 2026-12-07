@@ -2,7 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Sunday 6 December 2026 at 22:47* | [See embargoes by date](embargoes-by-date.md) |
+| *Monday 7 December 2026 at 22:48* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [Competitiveness Outlook 2026: Armenia, Republic of Moldova, Ukraine](https://doi.org/10.1787/ca38ae70-en)
 
@@ -1096,11 +1096,11 @@ Thursday 10 December 2026 at 10:00 | no launch event
 
 ------
 
-## [Supporting Investment in Energy Efficiency and Digitalisation in Italy - Evidence from the Evaluation of the Transition 5.0 Tax Credit](https://doi.org/10.1787/8d03a19e-en)
+## [OECD Development Co‑operation Peer Reviews: Japan 2026](https://doi.org/10.1787/69ce68c8-en)
 
 Embargo date | Launch date
 -------------|:------------:
-Thursday 17 December 2026 at 8:00 | no launch event
+Monday 14 December 2026 at 7:00 | no launch event
 
 ### Status Information
 
@@ -1109,9 +1109,30 @@ Thursday 17 December 2026 at 8:00 | no launch event
 
 ### Additional Information
 
-* Directorate: *Economics Department*
+* Directorate: *Development Co-operation Directorate*
 * Language: *English*
 * Availability: *Forthcoming*
+* Type of publication: *Book*
+* Format: *PDF*
+
+------
+
+## [Supporting Investment in Energy Efficiency and Digitalisation in Italy - Evidence from the Evaluation of the Transition 5.0 Tax Credit](https://doi.org/10.1787/8d03a19e-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 17 December 2026 at 8:00 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Economics Department*
+* Language: *English*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
 * Format: *PDF*
 
