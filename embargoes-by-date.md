@@ -2,9 +2,8 @@
 
 Data generated on | |
 |:-----|------:|
-| *Monday 7 December 2026 at 22:48* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Tuesday 8 December 2026 at 22:50* | [See embargoes by publication](embargoes-by-publication.md) |
 
-* [5 December 2026](#5-december-2026)
 * [7 December 2026](#7-december-2026)
 * [8 December 2026](#8-december-2026)
 * [9 December 2026](#9-december-2026)
@@ -12,31 +11,6 @@ Data generated on | |
 * [14 December 2026](#14-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
-
-------
-
-# 5 December 2026
-
-## [Competitiveness Outlook 2026: Armenia, Republic of Moldova, Ukraine](https://doi.org/10.1787/ca38ae70-en)
-
-Embargo date | Launch date
--------------|:------------:
-Saturday 5 December 2026 at 23:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Global Relations and Cooperation Directorate*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Book*
-* Format: *PDF*
-
-------
 
 ------
 
@@ -230,16 +204,16 @@ Thursday 10 December 2026 at 8:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Environment Directorate*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
-* Formats: *Paperback, PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
@@ -1137,16 +1111,16 @@ Monday 14 December 2026 at 7:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Development Co-operation Directorate*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Book*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
