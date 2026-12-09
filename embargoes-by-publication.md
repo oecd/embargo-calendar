@@ -2,49 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Tuesday 8 December 2026 at 22:50* | [See embargoes by date](embargoes-by-date.md) |
-
-## [Assessing Progress Towards the Nordic Vision 2030](https://doi.org/10.1787/122288e5-en)
-
-Embargo date | Launch date
--------------|:------------:
-Monday 7 December 2026 at 8:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
-
-## [Critical Minerals, International Trade and Economic Security](https://doi.org/10.1787/78f969ed-en)
-
-Embargo date | Launch date
--------------|:------------:
-Monday 7 December 2026 at 13:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Trade and Agriculture Directorate*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
+| *Wednesday 9 December 2026 at 22:50* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [Strategic Hospital Planning for High Value Health Systems](https://doi.org/10.1787/e82464dc-en)
 
@@ -546,7 +504,7 @@ Thursday 10 December 2026 at 10:00 | no launch event
 * Language: *English*
 * Availability: *Published*
 * Type of publication: *Short content*
-* Format: *PDF*
+* Formats: *DOCX, PDF*
 
 ------
 

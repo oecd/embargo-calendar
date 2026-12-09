@@ -2,61 +2,14 @@
 
 Data generated on | |
 |:-----|------:|
-| *Tuesday 8 December 2026 at 22:50* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Wednesday 9 December 2026 at 22:50* | [See embargoes by publication](embargoes-by-publication.md) |
 
-* [7 December 2026](#7-december-2026)
 * [8 December 2026](#8-december-2026)
 * [9 December 2026](#9-december-2026)
 * [10 December 2026](#10-december-2026)
 * [14 December 2026](#14-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
-
-------
-
-# 7 December 2026
-
-## [Assessing Progress Towards the Nordic Vision 2030](https://doi.org/10.1787/122288e5-en)
-
-Embargo date | Launch date
--------------|:------------:
-Monday 7 December 2026 at 8:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
-
-## [Critical Minerals, International Trade and Economic Security](https://doi.org/10.1787/78f969ed-en)
-
-Embargo date | Launch date
--------------|:------------:
-Monday 7 December 2026 at 13:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Trade and Agriculture Directorate*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
 
 ------
 
@@ -570,7 +523,7 @@ Thursday 10 December 2026 at 10:00 | no launch event
 * Language: *English*
 * Availability: *Published*
 * Type of publication: *Short content*
-* Format: *PDF*
+* Formats: *DOCX, PDF*
 
 ------
 
