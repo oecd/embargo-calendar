@@ -2,112 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Wednesday 9 December 2026 at 22:50* | [See embargoes by date](embargoes-by-date.md) |
-
-## [Strategic Hospital Planning for High Value Health Systems](https://doi.org/10.1787/e82464dc-en)
-
-Embargo date | Launch date
--------------|:------------:
-Tuesday 8 December 2026 at 7:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Directorate for Employment, Labour and Social Affairs*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
-
-## [OECD Review of Digital Education Policy in Lithuania](https://doi.org/10.1787/60dfcafb-en)
-
-Embargo date | Launch date
--------------|:------------:
-Tuesday 8 December 2026 at 8:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Directorate for Education and Skills*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Book*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
-
-## [Perspectives mondiales de l’investissement (version abrégée) - De profondes mutations, des gains incertains](https://doi.org/10.1787/bf585065-fr)
-
-Embargo date | Launch date
--------------|:------------:
-Tuesday 8 December 2026 at 8:15 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Directorate for Financial and Enterprise Affairs*
-* Language: *French*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, PDF, ZJCR, ZXML*
-
-------
-
-## [Global Investment Outlook - Big Shifts, Uncertain Gains](https://doi.org/10.1787/77e85b04-en)
-
-Embargo date | Launch date
--------------|:------------:
-Tuesday 8 December 2026 at 8:15 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Directorate for Financial and Enterprise Affairs*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
-
-## [Strengthening Women’s Economic Self-Sufficiency in Germany](https://doi.org/10.1787/a12f5525-en)
-
-Embargo date | Launch date
--------------|:------------:
-Tuesday 8 December 2026 at 9:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Directorate for Employment, Labour and Social Affairs*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Stand-alone monograph*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
+| *Thursday 10 December 2026 at 23:28* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [OECD Economic Surveys: Greece 2026](https://doi.org/10.1787/14edd919-en)
 
@@ -1033,6 +928,27 @@ Thursday 10 December 2026 at 10:00 | no launch event
 
 ------
 
+## [AI adoption is widespread but still shallow - Evidence from the new Global Economic Survey on AI](https://doi.org/10.1787/ab2795bf-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Friday 11 December 2026 at 10:30 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Economics Department*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Working paper*
+* Format: *PDF*
+
+------
+
 ## [OECD Development Co‑operation Peer Reviews: Japan 2026](https://doi.org/10.1787/69ce68c8-en)
 
 Embargo date | Launch date
@@ -1051,6 +967,27 @@ Monday 14 December 2026 at 7:00 | no launch event
 * Availability: *Published*
 * Type of publication: *Book*
 * Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
+
+------
+
+## [Disentangling health professional and system trust among primary care users](https://doi.org/10.1787/bfccd58b-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Monday 14 December 2026 at 23:01 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Directorate for Employment, Labour and Social Affairs*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Policy paper*
+* Formats: *PDF, ZJCR, ZXML*
 
 ------
 
@@ -1083,16 +1020,37 @@ Thursday 17 December 2026 at 9:00 | no launch event
 
 ### Status Information
 
-- [ ] FTI loaded
+- [x] FTI loaded 
 - [ ] Exported to OECD.org
 
 ### Additional Information
 
 * Directorate: *Directorate for Employment, Labour and Social Affairs*
 * Language: *English*
-* Availability: *Forthcoming*
+* Availability: *Published*
 * Type of publication: *Stand-alone monograph*
-* Format: *PDF*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
+
+------
+
+## [Opracowanie ram jakości na rzecz poprawy opieki długoterminowej w Polsce](https://doi.org/10.1787/76c06a93-pl)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 17 December 2026 at 9:00 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Directorate for Employment, Labour and Social Affairs*
+* Language: *Polish*
+* Availability: *Published*
+* Type of publication: *Stand-alone monograph*
+* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
 
 ------
 
