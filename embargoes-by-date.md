@@ -2,39 +2,13 @@
 
 Data generated on | |
 |:-----|------:|
-| *Thursday 10 December 2026 at 23:28* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Friday 11 December 2026 at 22:52* | [See embargoes by publication](embargoes-by-publication.md) |
 
-* [9 December 2026](#9-december-2026)
 * [10 December 2026](#10-december-2026)
 * [11 December 2026](#11-december-2026)
 * [14 December 2026](#14-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
-
-------
-
-# 9 December 2026
-
-## [OECD Economic Surveys: Greece 2026](https://doi.org/10.1787/14edd919-en)
-
-Embargo date | Launch date
--------------|:------------:
-Wednesday 9 December 2026 at 8:30 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Economics Department*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Economic survey*
-* Format: *PDF*
-
-------
 
 ------
 
@@ -951,7 +925,7 @@ Thursday 10 December 2026 at 10:00 | no launch event
 
 Embargo date | Launch date
 -------------|:------------:
-Friday 11 December 2026 at 10:30 | no launch event
+Friday 11 December 2026 at 11:30 | no launch event
 
 ### Status Information
 
@@ -1078,6 +1052,27 @@ Thursday 17 December 2026 at 9:00 | no launch event
 * Availability: *Published*
 * Type of publication: *Stand-alone monograph*
 * Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
+
+------
+
+## [Person-centred care for people having a cancer diagnosis - Insight from PaRIS](https://doi.org/10.1787/16f67d1a-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 17 December 2026 at 23:01 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Directorate for Employment, Labour and Social Affairs*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Policy brief*
+* Format: *PDF*
 
 ------
 
