@@ -2,9 +2,10 @@
 
 Data generated on | |
 |:-----|------:|
-| *Sunday 13 December 2026 at 22:47* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Monday 14 December 2026 at 22:51* | [See embargoes by publication](embargoes-by-publication.md) |
 
 * [14 December 2026](#14-december-2026)
+* [15 December 2026](#15-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
 
@@ -33,11 +34,15 @@ Monday 14 December 2026 at 7:00 | no launch event
 
 ------
 
-## [Disentangling health professional and system trust among primary care users](https://doi.org/10.1787/bfccd58b-en)
+------
+
+# 15 December 2026
+
+## [Tax policy reforms in middle-income jurisdictions](https://doi.org/10.1787/2c2e7d2d-en)
 
 Embargo date | Launch date
 -------------|:------------:
-Monday 14 December 2026 at 23:01 | no launch event
+Tuesday 15 December 2026 at 10:00 | no launch event
 
 ### Status Information
 
@@ -46,11 +51,11 @@ Monday 14 December 2026 at 23:01 | no launch event
 
 ### Additional Information
 
-* Directorate: *Directorate for Employment, Labour and Social Affairs*
+* Directorate: *Centre for Tax Policy and Administration*
 * Language: *English*
 * Availability: *Published*
-* Type of publication: *Policy paper*
-* Formats: *PDF, ZJCR, ZXML*
+* Type of publication: *Policy brief*
+* Formats: *DOCX, PDF, ZJCR*
 
 ------
 
