@@ -2,7 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Monday 14 December 2026 at 22:51* | [See embargoes by date](embargoes-by-date.md) |
+| *Tuesday 15 December 2026 at 22:49* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [OECD Development Co‑operation Peer Reviews: Japan 2026](https://doi.org/10.1787/69ce68c8-en)
 
@@ -109,11 +109,11 @@ Thursday 17 December 2026 at 9:00 | no launch event
 
 ------
 
-## [Person-centred care for people having a cancer diagnosis - Insight from PaRIS](https://doi.org/10.1787/16f67d1a-en)
+## [OECD Anti-Bribery Convention Phase 3 Report on Costa Rica - Implementing the Convention and Related Legal Instruments](https://doi.org/10.1787/c29708e6-en)
 
 Embargo date | Launch date
 -------------|:------------:
-Thursday 17 December 2026 at 23:01 | no launch event
+Thursday 17 December 2026 at 10:00 | no launch event
 
 ### Status Information
 
@@ -122,10 +122,52 @@ Thursday 17 December 2026 at 23:01 | no launch event
 
 ### Additional Information
 
-* Directorate: *Directorate for Employment, Labour and Social Affairs*
+* Directorate: *Directorate for Financial and Enterprise Affairs*
 * Language: *English*
 * Availability: *Published*
-* Type of publication: *Policy brief*
+* Type of publication: *Report*
+* Format: *PDF*
+
+------
+
+## [OECD Anti-Bribery Convention Phase 4 Follow-Up Report on Sweden - Implementing the Convention and Related Legal Instruments](https://doi.org/10.1787/1b736d0b-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 17 December 2026 at 10:00 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Directorate for Financial and Enterprise Affairs*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Report*
+* Format: *PDF*
+
+------
+
+## [OECD Anti-Bribery Convention Phase 2 Follow-Up Report on Romania - Implementing the Convention and Related Legal Instruments](https://doi.org/10.1787/59903993-en)
+
+Embargo date | Launch date
+-------------|:------------:
+Thursday 17 December 2026 at 10:00 | no launch event
+
+### Status Information
+
+- [x] FTI loaded 
+- [ ] Exported to OECD.org
+
+### Additional Information
+
+* Directorate: *Directorate for Financial and Enterprise Affairs*
+* Language: *English*
+* Availability: *Published*
+* Type of publication: *Report*
 * Format: *PDF*
 
 ------
