@@ -2,45 +2,7 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//OECD Embargo Calendar//NONSGML v1.0//EN
 BEGIN:VEVENT
-UID:10.1787/69ce68c8-end3e700
-SUMMARY:[Book] OECD Development Co‑operation Pee
- r Reviews: Japan 2026
-DESCRIPTION:*[Book] OECD Development Co‑operation Pe
- er Reviews: Japan 2026*\n\nDirectorate: 
- Development Co-operation Directorate\nLa
- nguage: English\nDOI: https://doi.org/10
- .1787/69ce68c8-en\nPublication type: Boo
- k\nReleased as: HTML, Paperback, PDF, ZJ
- CR, ZXML\n\nEmbargo date/time: Monday, 1
- 4 December 2026, 7:00 (GMT)\n\nOECD.org 
- export: never\nFTI loaded: ✓\n\nFor more
-  information see: https://oecd.github.io
- /embargo-calendar/embargoes-by-publicati
- on.html.\n\nPlease note: This informatio
- n was correct as of this afternoon at 22
- :49, it is updated each night; therefore
-  any subsequent updates may not yet be v
- isible here. Also, please be aware that 
- the different released media (PDF, HTML,
-  etc.) are not necessarily released at t
- he same time. For complete and up-to-dat
- e information see here: http://kappa.oec
- d.org/v3/search?term=69ce68c8-en.
-DTSTAMP:20261215T224908Z
-DTSTART:20261214T070000Z
-DTEND:20261214T071500Z
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-TRIGGER:-PT72H
-REPEAT:1
-DURATION:PT15M
-ACTION:DISPLAY
-DESCRIPTION:Reminder: [Book] OECD Development Co‑ope
- ration Peer Reviews: Japan 2026
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:10.1787/2c2e7d2d-end3e967
+UID:10.1787/2c2e7d2d-end3e169
 SUMMARY:[Policy brief] Tax policy reforms in mid
  dle-income jurisdictions
 DESCRIPTION:*[Policy brief] Tax policy reforms in mi
@@ -64,7 +26,7 @@ DESCRIPTION:*[Policy brief] Tax policy reforms in mi
  he same time. For complete and up-to-dat
  e information see here: http://kappa.oec
  d.org/v3/search?term=2c2e7d2d-en.
-DTSTAMP:20261215T224908Z
+DTSTAMP:20261216T224910Z
 DTSTART:20261215T100000Z
 DTEND:20261215T101500Z
 TRANSP:TRANSPARENT
@@ -78,7 +40,7 @@ DESCRIPTION:Reminder: [Policy brief] Tax policy refo
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/8d03a19e-end3e1177
+UID:10.1787/8d03a19e-end3e223
 SUMMARY:[Stand-alone monograph] Supporting Inves
  tment in Energy Efficiency and Digitalis
  ation in Italy - Evidence from the Evalu
@@ -106,7 +68,7 @@ DESCRIPTION:*[Stand-alone monograph] Supporting Inve
  ime. For complete and up-to-date informa
  tion see here: http://kappa.oecd.org/v3/
  search?term=8d03a19e-en.
-DTSTAMP:20261215T224908Z
+DTSTAMP:20261216T224910Z
 DTSTART:20261217T080000Z
 DTEND:20261217T081500Z
 TRANSP:TRANSPARENT
@@ -123,7 +85,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Suppor
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/9491ba42-end3e2295
+UID:10.1787/9491ba42-end3e1341
 SUMMARY:[Stand-alone monograph] Building a Quali
  ty Framework for Better Long-Term Care i
  n Poland
@@ -150,7 +112,7 @@ DESCRIPTION:*[Stand-alone monograph] Building a Qual
   complete and up-to-date information see
   here: http://kappa.oecd.org/v3/search?t
  erm=9491ba42-en.
-DTSTAMP:20261215T224908Z
+DTSTAMP:20261216T224910Z
 DTSTART:20261217T090000Z
 DTEND:20261217T091500Z
 TRANSP:TRANSPARENT
@@ -165,7 +127,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Buildi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/76c06a93-pld3e2400
+UID:10.1787/76c06a93-pld3e1446
 SUMMARY:[Stand-alone monograph] Opracowanie ram 
  jakości na rzecz poprawy opieki długoter
  minowej w Polsce
@@ -192,7 +154,7 @@ DESCRIPTION:*[Stand-alone monograph] Opracowanie ram
  me. For complete and up-to-date informat
  ion see here: http://kappa.oecd.org/v3/s
  earch?term=76c06a93-pl.
-DTSTAMP:20261215T224908Z
+DTSTAMP:20261216T224910Z
 DTSTART:20261217T090000Z
 DTEND:20261217T091500Z
 TRANSP:TRANSPARENT
@@ -207,7 +169,7 @@ DESCRIPTION:Reminder: [Stand-alone monograph] Opraco
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/c29708e6-end3e2612
+UID:10.1787/c29708e6-end3e1658
 SUMMARY:[Report] OECD Anti-Bribery Convention Ph
  ase 3 Report on Costa Rica - Implementin
  g the Convention and Related Legal Instr
@@ -235,7 +197,7 @@ DESCRIPTION:*[Report] OECD Anti-Bribery Convention P
  and up-to-date information see here: htt
  p://kappa.oecd.org/v3/search?term=c29708
  e6-en.
-DTSTAMP:20261215T224908Z
+DTSTAMP:20261216T224910Z
 DTSTART:20261217T100000Z
 DTEND:20261217T101500Z
 TRANSP:TRANSPARENT
@@ -251,7 +213,7 @@ DESCRIPTION:Reminder: [Report] OECD Anti-Bribery Con
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/1b736d0b-end3e2666
+UID:10.1787/1b736d0b-end3e1712
 SUMMARY:[Report] OECD Anti-Bribery Convention Ph
  ase 4 Follow-Up Report on Sweden - Imple
  menting the Convention and Related Legal
@@ -279,7 +241,7 @@ DESCRIPTION:*[Report] OECD Anti-Bribery Convention P
  plete and up-to-date information see her
  e: http://kappa.oecd.org/v3/search?term=
  1b736d0b-en.
-DTSTAMP:20261215T224908Z
+DTSTAMP:20261216T224910Z
 DTSTART:20261217T100000Z
 DTEND:20261217T101500Z
 TRANSP:TRANSPARENT
@@ -295,7 +257,7 @@ DESCRIPTION:Reminder: [Report] OECD Anti-Bribery Con
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/59903993-end3e2720
+UID:10.1787/59903993-end3e1766
 SUMMARY:[Report] OECD Anti-Bribery Convention Ph
  ase 2 Follow-Up Report on Romania - Impl
  ementing the Convention and Related Lega
@@ -323,7 +285,7 @@ DESCRIPTION:*[Report] OECD Anti-Bribery Convention P
  mplete and up-to-date information see he
  re: http://kappa.oecd.org/v3/search?term
  =59903993-en.
-DTSTAMP:20261215T224908Z
+DTSTAMP:20261216T224910Z
 DTSTART:20261217T100000Z
 DTEND:20261217T101500Z
 TRANSP:TRANSPARENT
@@ -339,7 +301,7 @@ DESCRIPTION:Reminder: [Report] OECD Anti-Bribery Con
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:10.1787/3df37c8e-end3e2986
+UID:10.1787/3df37c8e-end3e1979
 SUMMARY:[Book] OECD Tax Policy Reviews: Costa Ri
  ca 2027
 DESCRIPTION:*[Book] OECD Tax Policy Reviews: Costa R
@@ -362,7 +324,7 @@ DESCRIPTION:*[Book] OECD Tax Policy Reviews: Costa R
  t the same time. For complete and up-to-
  date information see here: http://kappa.
  oecd.org/v3/search?term=3df37c8e-en.
-DTSTAMP:20261215T224908Z
+DTSTAMP:20261216T224910Z
 DTSTART:20270114T150000Z
 DTEND:20270114T151500Z
 TRANSP:TRANSPARENT

@@ -2,37 +2,11 @@
 
 Data generated on | |
 |:-----|------:|
-| *Tuesday 15 December 2026 at 22:49* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Wednesday 16 December 2026 at 22:49* | [See embargoes by publication](embargoes-by-publication.md) |
 
-* [14 December 2026](#14-december-2026)
 * [15 December 2026](#15-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
-
-------
-
-# 14 December 2026
-
-## [OECD Development Co‑operation Peer Reviews: Japan 2026](https://doi.org/10.1787/69ce68c8-en)
-
-Embargo date | Launch date
--------------|:------------:
-Monday 14 December 2026 at 7:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Development Co-operation Directorate*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Book*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
 
 ------
 

@@ -2,28 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Tuesday 15 December 2026 at 22:49* | [See embargoes by date](embargoes-by-date.md) |
-
-## [OECD Development Co‑operation Peer Reviews: Japan 2026](https://doi.org/10.1787/69ce68c8-en)
-
-Embargo date | Launch date
--------------|:------------:
-Monday 14 December 2026 at 7:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Development Co-operation Directorate*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Book*
-* Formats: *HTML, Paperback, PDF, ZJCR, ZXML*
-
-------
+| *Wednesday 16 December 2026 at 22:49* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [Tax policy reforms in middle-income jurisdictions](https://doi.org/10.1787/2c2e7d2d-en)
 
