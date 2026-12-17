@@ -2,36 +2,10 @@
 
 Data generated on | |
 |:-----|------:|
-| *Wednesday 16 December 2026 at 22:49* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Thursday 17 December 2026 at 22:49* | [See embargoes by publication](embargoes-by-publication.md) |
 
-* [15 December 2026](#15-december-2026)
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
-
-------
-
-# 15 December 2026
-
-## [Tax policy reforms in middle-income jurisdictions](https://doi.org/10.1787/2c2e7d2d-en)
-
-Embargo date | Launch date
--------------|:------------:
-Tuesday 15 December 2026 at 10:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Centre for Tax Policy and Administration*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Policy brief*
-* Formats: *DOCX, PDF, ZJCR*
-
-------
 
 ------
 

@@ -2,28 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Wednesday 16 December 2026 at 22:49* | [See embargoes by date](embargoes-by-date.md) |
-
-## [Tax policy reforms in middle-income jurisdictions](https://doi.org/10.1787/2c2e7d2d-en)
-
-Embargo date | Launch date
--------------|:------------:
-Tuesday 15 December 2026 at 10:00 | no launch event
-
-### Status Information
-
-- [x] FTI loaded 
-- [ ] Exported to OECD.org
-
-### Additional Information
-
-* Directorate: *Centre for Tax Policy and Administration*
-* Language: *English*
-* Availability: *Published*
-* Type of publication: *Policy brief*
-* Formats: *DOCX, PDF, ZJCR*
-
-------
+| *Thursday 17 December 2026 at 22:49* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [Supporting Investment in Energy Efficiency and Digitalisation in Italy - Evidence from the Evaluation of the Transition 5.0 Tax Credit](https://doi.org/10.1787/8d03a19e-en)
 
