@@ -2,7 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Thursday 17 December 2026 at 22:49* | [See embargoes by date](embargoes-by-date.md) |
+| *Friday 18 December 2026 at 22:48* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [Supporting Investment in Energy Efficiency and Digitalisation in Italy - Evidence from the Evaluation of the Transition 5.0 Tax Credit](https://doi.org/10.1787/8d03a19e-en)
 

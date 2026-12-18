@@ -2,7 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Thursday 17 December 2026 at 22:49* | [See embargoes by publication](embargoes-by-publication.md) |
+| *Friday 18 December 2026 at 22:48* | [See embargoes by publication](embargoes-by-publication.md) |
 
 * [17 December 2026](#17-december-2026)
 * [14 January 2027](#14-january-2027)
