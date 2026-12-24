@@ -2,7 +2,7 @@
 
 Data generated on | |
 |:-----|------:|
-| *Wednesday 23 December 2026 at 22:47* | [See embargoes by date](embargoes-by-date.md) |
+| *Thursday 24 December 2026 at 22:48* | [See embargoes by date](embargoes-by-date.md) |
 
 ## [OECD Tax Policy Reviews: Costa Rica 2027](https://doi.org/10.1787/3df37c8e-en)
 
